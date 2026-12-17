@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rouret.github.io/frostmc-wiki/sitemap.xml

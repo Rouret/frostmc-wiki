@@ -1,0 +1,2754 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Chaque version publiée du plugin a un tag git. Pour rejouer ou relire le jeu tel qu'il était : git checkout v1.4.10 (par exemple), puis git checkout…">
+      
+      
+      
+        <link rel="canonical" href="https://rouret.github.io/frostmc-wiki/reference/versions/">
+      
+      
+        <link rel="prev" href="../equilibrage/">
+      
+      
+        <link rel="next" href="../reglages/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../images/icone.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Journal des versions - Wiki FrostMc</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../css/frostmc.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wiki FrostMc">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Journal des versions | Wiki FrostMc">
+  <meta property="og:description" content="Chaque version publiée du plugin a un tag git. Pour rejouer ou relire le jeu tel qu'il était : git checkout v1.4.10 (par exemple), puis git checkout…">
+  <meta property="og:url" content="https://rouret.github.io/frostmc-wiki/reference/versions/">
+  <meta property="og:image" content="https://rouret.github.io/frostmc-wiki/images/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@RouretLucas">
+  <meta name="twitter:title" content="Journal des versions | Wiki FrostMc">
+  <meta name="twitter:description" content="Chaque version publiée du plugin a un tag git. Pour rejouer ou relire le jeu tel qu'il était : git checkout v1.4.10 (par exemple), puis git checkout…">
+  <meta name="twitter:image" content="https://rouret.github.io/frostmc-wiki/images/partage.png">
+  
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#journal-des-versions" class="md-skip">
+          Aller au contenu
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+  Serveur en développement : il ne tourne qu'en local pour l'instant. Intéressé ?
+  Écrivez-moi sur <a href="https://x.com/RouretLucas">X (Twitter)</a>.
+
+          </div>
+          
+        </aside>
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../.." title="Wiki FrostMc" class="md-header__button md-logo" aria-label="Wiki FrostMc" data-md-component="logo">
+      
+  <img src="../../images/icone.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Wiki FrostMc
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Journal des versions
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Passer en mode sombre"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Passer en mode sombre" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Passer en mode clair"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Passer en mode clair" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Rechercher" placeholder="Rechercher" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Recherche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Effacer" aria-label="Effacer" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialisation de la recherche
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Wiki FrostMc" class="md-nav__button md-logo" aria-label="Wiki FrostMc" data-md-component="logo">
+      
+  <img src="../../images/icone.png" alt="logo">
+
+    </a>
+    Wiki FrostMc
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accueil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Survivre
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Survivre
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/aviateur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'histoire et le vieil aviateur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/but/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le but
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/froid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le froid
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/se-rechauffer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Se réchauffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/tempetes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les tempêtes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/vetements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vêtements, skis et patins
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/soins-nourriture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soins et nourriture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/a-terre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À terre et mort
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    La base
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    La base
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/generateur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le générateur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/recherches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les recherches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/etabli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'établi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/atelier/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atelier mécanique et postes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/coffres/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les coffres de la base
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/defense/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Défendre la base
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/objets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les objets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explorer
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Explorer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/fouille/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fouille et butin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/chances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chances : lieux et butin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/lieux/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les lieux
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/souterrains/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les souterrains
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/camps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les villages occupés
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/carte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte, radar et talkies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/marchand/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le marchand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les menaces
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Les menaces
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/zombies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les zombies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/sieges/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les sièges et le Colosse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/armes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les armes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    La partie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    La partie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/deroulement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Une partie, jour par jour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/difficulte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Difficulté
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/interface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'écran et les sons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/succes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les succès
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/lobby/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le lobby
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/commandes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commandes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Référence
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Référence
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../equilibrage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    État du jeu et équilibrage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Journal des versions
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Journal des versions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="Sur cette page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Sur cette page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1162-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.16.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#191-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#190-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#180-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#171-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#170-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#160-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#154-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.4 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#153-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.3 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#152-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#151-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#150-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1410-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.10 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#149-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.9 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#148-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.8 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#147-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.7 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#146-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.6 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#145-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.5 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#144-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.4 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#143-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.3 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#142-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#141-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#140-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#132-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#131-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#130-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#121-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#120-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#114-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.4 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#113-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.3 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#112-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#111-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#110-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#100-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.0.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reglages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : reglages.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recherches-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : recherches.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loot-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : loot.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../marchand-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : marchand.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recettes-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : recettes.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contribuer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contribuer au wiki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="Sur cette page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Sur cette page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1162-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.16.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#191-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#190-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#180-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#171-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#170-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#160-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#154-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.4 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#153-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.3 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#152-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#151-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#150-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1410-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.10 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#149-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.9 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#148-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.8 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#147-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.7 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#146-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.6 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#145-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.5 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#144-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.4 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#143-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.3 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#142-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#141-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#140-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#132-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#131-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#130-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#121-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#120-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#114-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.4 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#113-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.3 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#112-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.2 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#111-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.1 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#110-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#100-2026-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.0.0 2026-12-17
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="journal-des-versions">Journal des versions<a class="headerlink" href="#journal-des-versions" title="Permanent link">&para;</a></h1>
+<p>Chaque version publiée du plugin a un tag git. Pour rejouer ou relire le jeu tel qu'il était : <code>git checkout v1.4.10</code> (par exemple), puis <code>git checkout master</code> pour revenir.</p>
+<h3 id="1162-2026-12-17">1.16.2 <small>2026-12-17</small><a class="headerlink" href="#1162-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Équilibrage (1.16.2) : réglages de Lucas. Bandage 2 PV, armes de mêlée retouchées (couteau 1,8 coup/s portée 1,5 ; batte 5 ; pied de biche 6 ; barre de fer 8 portée 3,5), tir à la tête ×1,4, villages occupés à 10 gardes plus solides (tireur 30 PV précision 0,65, cogneur 36 PV), arme lâchée 40 % ; bonnet à 2 tissus, barbelés à 2 ferrailles sans ficelle</p>
+<h3 id="191-2026-12-17">1.9.1 <small>2026-12-17</small><a class="headerlink" href="#191-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Caisse à armes dans les villages (1.9.1) : le bunker radio des villages (maison_bunker_radio, outils/villages.py relancé) a aussi sa caisse à armes et son butin de radar</p>
+<h3 id="190-2026-12-17">1.9.0 <small>2026-12-17</small><a class="headerlink" href="#190-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Atelier, radar et lit (1.9.0) : établi et atelier mécanique sans case d'information ni de conseil (une ligne par catégorie, fenêtres de 4 et 2 lignes, nouveaux fonds) ; lanterne et flasque de gnôle retirées (recettes, objet, marchand) ; le radar couvre toute la carte dès sa pose, sans amélioration ni son ; clic droit sur le talkie : la carte commune en direct (générateur, radar, joueurs), encore un clic pour le ranger ; repos : couché dans un lit dans la zone du générateur allumé, un demi-cœur par seconde, debout dans la zone, un demi-cœur toutes les 10 s (le lit ne fait pas passer la nuit ni ne fixe la réapparition)</p>
+<h3 id="180-2026-12-17">1.8.0 <small>2026-12-17</small><a class="headerlink" href="#180-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Loot par lieu (1.8.0) : chaque lieu a son butin en plus (loot.yml, lieux) : villages vêtements et matériaux, sous-marins soins et matériel, bunker radio et abris munitions ; nouvelle caisse à armes de 2x1x2 (armes, munitions, poudre) au bunker radio, au P.C. et à l'armurerie des abris et dans la soute des sous-marins ; recycleur retiré : casser un bloc de métal ou user un outil en métal jusqu'à la casse donne 1 ferraille, 10 % de chances de vis et 0,1 % de pièce mécanique ; tissu et laine plus fréquents, la laine a une icône de pelote (16 couleurs) ; troupeaux de moutons posés à la génération ; gnôle et pépites de fer retirées du loot ; loot v13</p>
+<h3 id="171-2026-12-17">1.7.1 <small>2026-12-17</small><a class="headerlink" href="#171-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Correction (1.7.1) : rétablit les murs de défense (1.6.0 : Murs.java, recettes, recherches, page Défense du wiki) que le commit des sièges en 15 jours avait effacés par erreur (préparé sur l'état d'avant les murs)</p>
+<h3 id="170-2026-12-17">1.7.0 <small>2026-12-17</small><a class="headerlink" href="#170-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Wiki (1.7.0) : sièges et zombies, remet les changements de la partie en 15 jours écrasés par le commit précédent (Colosse la nuit colosse_nuit, alerte si personne à la base, portes dès le jour 5)</p>
+<h3 id="160-2026-12-17">1.6.0 <small>2026-12-17</small><a class="headerlink" href="#160-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Murs de défense (1.6.0) : murs en bois, en pierre et en fer à l'établi, posés d'un coup en pan de 3x1x3 vrais blocs ; en main, plan fantôme visible du seul porteur (verre bleu si la place est libre, rouge sinon) ; une fois posés, ils se cassent bloc par bloc sans rien rendre (place pour une porte) ; les zombies les cassent selon la classe bois, pierre ou fer, le Sapeur n'emporte pas le fer ; la recherche « mur » donne le mur en fer au lieu du mur de ferraille (plus fabriqué) ; recherches v9</p>
+<h3 id="154-2026-12-17">1.5.4 <small>2026-12-17</small><a class="headerlink" href="#154-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Sons (1.5.4) : les sons de Froid.java (générateur, annonces de partie) passent aussi dans la catégorie Ambiance</p>
+<h3 id="153-2026-12-17">1.5.3 <small>2026-12-17</small><a class="headerlink" href="#153-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Sons (1.5.3) : plus de sons de radar (grésillements au pied du mât, talkie en main) ; vent moins fort (0,4 dehors et 0,15 à l'abri au lieu de 0,75 et 0,3 ; souffle de tempête 0,3 et 0,12 au lieu de 0,5 et 0,2), toujours en Météo ; tous les autres sons du plugin passent dans la catégorie Ambiance (curseur « Ambiance/environnement »)</p>
+<h3 id="152-2026-12-17">1.5.2 <small>2026-12-17</small><a class="headerlink" href="#152-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Camps, détresse et caisses de départ (1.5.2) : un camp est libéré quand le chef et tous ses gardes sont tués (plus de feux à éteindre) ; un poste avancé sur trois garde un feu de camp (nouvelle pièce poste_garde sans feu, nouvelles cartes) ; pistolet et fusée de détresse toujours dans la bordure (meuble à 12 blocs au moins du bord), l'un des deux au hasard dans un camp, l'autre ailleurs ; correction : les caisses de départ n'apparaissaient plus depuis le lobby (le sol était cherché sous la plateforme d'attente)</p>
+<h3 id="151-2026-12-17">1.5.1 <small>2026-12-17</small><a class="headerlink" href="#151-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Armes à feu (1.5.1) : tir au clic gauche (aussi sur une créature au contact, coup de crosse à vide), le clic droit ne tire plus et ouvre coffres et portes, F recharge ; l'arme ne mine plus les blocs ; fusil de chasse rechargé en 2,5 s au lieu de 4</p>
+<h3 id="150-2026-12-17">1.5.0 <small>2026-12-17</small><a class="headerlink" href="#150-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Wiki (1.5.0) : site des joueurs dans wiki/ (MkDocs Material, 25 pages par concept), chiffres lus dans les réglages et les recettes au build, publication GitHub Pages, règle de mise à jour dans CLAUDE.md</p>
+<h3 id="1410-2026-12-17">1.4.10 <small>2026-12-17</small><a class="headerlink" href="#1410-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Poudre à canon (1.4.10) : 5 % de chance par meuble en surface (1 à 2), 15 % sous terre (1 à 3), au lieu des tirages des caisses et étagères et des 40 % souterrains ; le Sapeur reste ; loot v12</p>
+<h3 id="149-2026-12-17">1.4.9 <small>2026-12-17</small><a class="headerlink" href="#149-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Loot (1.4.9) : poudre à canon dans les meubles souterrains (40 % de chance, 1 à 3, en plus des tirages) ; correction : Loot.VERSION passe à 11, les loot.yml v8 à v10 n'étaient jamais copiés sur le serveur</p>
+<h3 id="148-2026-12-17">1.4.8 <small>2026-12-17</small><a class="headerlink" href="#148-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Camps (1.4.8) : 6 gardes par camp, chef en plus, quel que soit le nombre de joueurs ; plus de renforts ; un garde tué ne revient pas, même après être parti (compté sur le drapeau) ; les feux restent à éteindre pour libérer le camp</p>
+<h3 id="147-2026-12-17">1.4.7 <small>2026-12-17</small><a class="headerlink" href="#147-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Camps (1.4.7) : messages des villages occupés dans le chat, seulement aux joueurs sur place (plus de grands titres, plus d'annonce à tous) ; un tiers d'ennemis en moins (gardes 2 + 1 par joueur au réveil au lieu de 3, 7 au plus au lieu de 10, un renfort toutes les 45 s au lieu de 30)</p>
+<h3 id="146-2026-12-17">1.4.6 <small>2026-12-17</small><a class="headerlink" href="#146-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Sièges et toit (1.4.6) : /froid stopvague arrête le siège en cours (vagues réelles ou simulées, zombies retirés) ; le bonus de toit (et Calfeutrage) marche aussi sous terre (toit_y_min à -64)</p>
+<h3 id="145-2026-12-17">1.4.5 <small>2026-12-17</small><a class="headerlink" href="#145-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Faim (1.4.5) : la faim descend 10 % moins vite qu'en vanilla (réglage faim.vitesse)</p>
+<h3 id="144-2026-12-17">1.4.4 <small>2026-12-17</small><a class="headerlink" href="#144-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Calfeutrage (1.4.4) : sous un toit, plus aucune perte de chaleur une fois la recherche faite (au lieu de 70 % en moins) ; recherches.yml v8</p>
+<h3 id="143-2026-12-17">1.4.3 <small>2026-12-17</small><a class="headerlink" href="#143-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Lave (1.4.3) : seul un lac de lave réchauffe (au moins 12 blocs de lave source à 4 blocs), la lave versée au seau ne suffit plus</p>
+<h3 id="142-2026-12-17">1.4.2 <small>2026-12-17</small><a class="headerlink" href="#142-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Poudre à canon (1.4.2) : dans les caisses et étagères (peu commune, 1 à 2, loot v10) ; un Sapeur tué en lâche 1 à 2 ; les munitions de l'armurier deviennent fabricables</p>
+<h3 id="141-2026-12-17">1.4.1 <small>2026-12-17</small><a class="headerlink" href="#141-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Camps (1.4.1) : les tireurs des villages occupés tirent 40 % moins souvent (un tir toutes les 83 ticks au lieu de 50) et font 40 % de dégâts en moins (2,4 + 0,18 par jour au lieu de 4 + 0,3)</p>
+<h3 id="140-2026-12-17">1.4.0 <small>2026-12-17</small><a class="headerlink" href="#140-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Coffres de la base (1.4.0) : les dépôts de recherche du générateur et sa réparation puisent aussi dans l'inventaire puis dans les coffres et tonneaux de la zone chaude ; textes de l'arbre et du générateur ajustés</p>
+<h3 id="132-2026-12-17">1.3.2 <small>2026-12-17</small><a class="headerlink" href="#132-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Minerais (1.3.2) : plus de lapis, diamant, or ni cuivre dans les nouvelles cartes (datapack : leurs placements vanilla à 0) ; fer et charbon inchangés</p>
+<h3 id="131-2026-12-17">1.3.1 <small>2026-12-17</small><a class="headerlink" href="#131-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Froid (1.3.1) : perte de chaleur de base divisée par 2 (0,1 vers 0,05 degré par seconde au bord de la zone) ; plus d'aggravation au fil des jours (perte_par_jour à 1 partout)</p>
+<h3 id="130-2026-12-17">1.3.0 <small>2026-12-17</small><a class="headerlink" href="#130-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Coffres de la base (1.3.0) : l'établi et l'atelier puisent dans l'inventaire puis dans les coffres et tonneaux de la zone chaude du générateur ; l'écran montre la part prise aux coffres ; le marchand reste payé depuis l'inventaire</p>
+<h3 id="121-2026-12-17">1.2.1 <small>2026-12-17</small><a class="headerlink" href="#121-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>À terre (1.2.1) : un joueur à terre ne prend plus aucun dégât (zombies, joueurs, chute, froid ; seul le compte à rebours ou l'abandon le tue) et les monstres le lâchent et ne peuvent plus le cibler ; les assaillants de siège l'ignorent</p>
+<h3 id="120-2026-12-17">1.2.0 <small>2026-12-17</small><a class="headerlink" href="#120-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Lave (1.2.0) : la lave à moins de 3 blocs réchauffe doucement (0,5/s, jusqu'à 18 sur 20) quand ni le générateur ni un feu ne chauffent ; réglages lave.*</p>
+<h3 id="114-2026-12-17">1.1.4 <small>2026-12-17</small><a class="headerlink" href="#114-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Tempêtes (1.1.4) : le vent de tempête passe dans la catégorie Météo, comme le vent d'ambiance</p>
+<h3 id="113-2026-12-17">1.1.3 <small>2026-12-17</small><a class="headerlink" href="#113-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Ambiance (1.1.3) : le vent passe dans la catégorie Météo, réglé par ce curseur au lieu d'Ambiance/environnement</p>
+<h3 id="112-2026-12-17">1.1.2 <small>2026-12-17</small><a class="headerlink" href="#112-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Resource pack (1.1.2) : l'URL reprend l'adresse tapée par le joueur au lieu de localhost, qui ne marchait que sur le PC du serveur ; pack-url dans config.yml pour la forcer</p>
+<h3 id="111-2026-12-17">1.1.1 <small>2026-12-17</small><a class="headerlink" href="#111-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Lobby (1.1.1) : plus de bordure d'attente tant que le lobby est en place, la plateforme suffit (la bordure reste si l'on attend sans lobby, après /froid stop)</p>
+<h3 id="110-2026-12-17">1.1.0 <small>2026-12-17</small><a class="headerlink" href="#110-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Lobby d'attente (1.1.0) : plateforme en l'air au-dessus du générateur après /froid new, où tout le monde attend (même ceux qui rejoignent) ; stands façon musée, cliquables : cinématiques du générateur et des lieux à fouiller (village, métro vu de l'intérieur, camp à capturer), arbre des recherches, recette de l'établi ; galerie des zombies debout avec la statue du Colosse ; /froid start retire la plateforme et pose tout le monde près du générateur ; /froid lobby la reconstruit</p>
+<h3 id="100-2026-12-17">1.0.0 <small>2026-12-17</small><a class="headerlink" href="#100-2026-12-17" title="Permanent link">&para;</a></h3>
+<p>Version 1.0.0 : numéro dans plugin.yml, règle de versionnage dans CLAUDE.md, état du serveur</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Retour en haut de la page
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
+        
+          
+          <a href="../equilibrage/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: État du jeu et équilibrage">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Précédent
+              </span>
+              <div class="md-ellipsis">
+                État du jeu et équilibrage
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../reglages/" class="md-footer__link md-footer__link--next" aria-label="Suivant: Tous les réglages : reglages.yml">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Suivant
+              </span>
+              <div class="md-ellipsis">
+                Tous les réglages : reglages.yml
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Les chiffres de ce wiki sont lus dans les réglages du plugin à chaque build.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "navigation.instant", "search.suggest", "search.highlight", "content.tooltips", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

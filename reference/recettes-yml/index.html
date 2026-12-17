@@ -1,0 +1,2164 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Le fichier complet des recettes de l'établi, de l'atelier mécanique et de l'établi d'armurier. La présentation lisible est sur les pages L'établi et…">
+      
+      
+      
+        <link rel="canonical" href="https://rouret.github.io/frostmc-wiki/reference/recettes-yml/">
+      
+      
+        <link rel="prev" href="../marchand-yml/">
+      
+      
+        <link rel="next" href="../../contribuer/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../images/icone.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Tous les réglages : recettes.yml - Wiki FrostMc</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../css/frostmc.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wiki FrostMc">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Tous les réglages : recettes.yml | Wiki FrostMc">
+  <meta property="og:description" content="Le fichier complet des recettes de l'établi, de l'atelier mécanique et de l'établi d'armurier. La présentation lisible est sur les pages L'établi et…">
+  <meta property="og:url" content="https://rouret.github.io/frostmc-wiki/reference/recettes-yml/">
+  <meta property="og:image" content="https://rouret.github.io/frostmc-wiki/images/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@RouretLucas">
+  <meta name="twitter:title" content="Tous les réglages : recettes.yml | Wiki FrostMc">
+  <meta name="twitter:description" content="Le fichier complet des recettes de l'établi, de l'atelier mécanique et de l'établi d'armurier. La présentation lisible est sur les pages L'établi et…">
+  <meta name="twitter:image" content="https://rouret.github.io/frostmc-wiki/images/partage.png">
+  
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tous-les-reglages-recettesyml" class="md-skip">
+          Aller au contenu
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+  Serveur en développement : il ne tourne qu'en local pour l'instant. Intéressé ?
+  Écrivez-moi sur <a href="https://x.com/RouretLucas">X (Twitter)</a>.
+
+          </div>
+          
+        </aside>
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../.." title="Wiki FrostMc" class="md-header__button md-logo" aria-label="Wiki FrostMc" data-md-component="logo">
+      
+  <img src="../../images/icone.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Wiki FrostMc
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tous les réglages : recettes.yml
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Passer en mode sombre"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Passer en mode sombre" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Passer en mode clair"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Passer en mode clair" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Rechercher" placeholder="Rechercher" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Recherche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Effacer" aria-label="Effacer" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialisation de la recherche
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Wiki FrostMc" class="md-nav__button md-logo" aria-label="Wiki FrostMc" data-md-component="logo">
+      
+  <img src="../../images/icone.png" alt="logo">
+
+    </a>
+    Wiki FrostMc
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accueil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Survivre
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Survivre
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/aviateur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'histoire et le vieil aviateur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/but/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le but
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/froid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le froid
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/se-rechauffer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Se réchauffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/tempetes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les tempêtes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/vetements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vêtements, skis et patins
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/soins-nourriture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soins et nourriture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/a-terre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À terre et mort
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    La base
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    La base
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/generateur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le générateur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/recherches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les recherches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/etabli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'établi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/atelier/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atelier mécanique et postes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/coffres/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les coffres de la base
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/defense/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Défendre la base
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/objets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les objets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explorer
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Explorer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/fouille/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fouille et butin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/chances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chances : lieux et butin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/lieux/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les lieux
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/souterrains/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les souterrains
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/camps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les villages occupés
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/carte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte, radar et talkies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/marchand/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le marchand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les menaces
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Les menaces
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/zombies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les zombies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/sieges/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les sièges et le Colosse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/armes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les armes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    La partie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    La partie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/deroulement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Une partie, jour par jour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/difficulte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Difficulté
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/interface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'écran et les sons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/succes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les succès
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/lobby/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le lobby
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/commandes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commandes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Référence
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Référence
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../equilibrage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    État du jeu et équilibrage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Journal des versions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reglages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : reglages.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recherches-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : recherches.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loot-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : loot.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../marchand-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : marchand.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : recettes.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contribuer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contribuer au wiki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="Sur cette page">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="tous-les-reglages-recettesyml">Tous les réglages : recettes.yml<a class="headerlink" href="#tous-les-reglages-recettesyml" title="Permanent link">&para;</a></h1>
+<p>Le fichier complet des recettes de l'établi, de l'atelier mécanique et de l'établi d'armurier. La présentation lisible est sur les pages <a href="../../base/etabli/">L'établi</a> et <a href="../../base/atelier/">Atelier mécanique et postes</a>.</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Recettes de l'établi, de l'atelier mécanique et de l'établi d'armurier (Recettes.java). Le wiki les lit ici aussi.</span>
+<span class="c1"># Copié dans plugins/Froid/recettes.yml au premier démarrage : c'est ce fichier du serveur qui compte. Si « version »</span>
+<span class="c1"># est plus petite que celle du plugin, il est renommé en recettes-ancien.yml et remplacé par celui du plugin.</span>
+<span class="c1">#</span>
+<span class="c1"># Une catégorie = une ligne de la fenêtre, 7 recettes au plus (au-delà, elles ne s'affichent pas : ajouter une catégorie).</span>
+<span class="c1"># Résultat :    objet: BANDAGE (objet du jeu) ou item: IRON_AXE (item Minecraft), quantite (1 par défaut) ;</span>
+<span class="c1">#               couleur: "9c3b2a" pour teindre un vêtement ; special: ragout_viande, carte ou atelier (objets à part).</span>
+<span class="c1"># Ingrédients : {objet: TISSU, n: 2}                     objet du jeu</span>
+<span class="c1">#               {item: [STONE, COBBLESTONE], nom: Pierre, n: 5}   un de ces items Minecraft, non marqué par le plugin</span>
+<span class="c1">#               {tag: planks, nom: Planches, n: 4}       un tag Minecraft (logs, planks, wool...)</span>
+<span class="c1">#               {combustible: 1}                         charbon, charbon de bois ou briquette</span>
+<span class="c1"># recherche :   identifiant d'un nœud de recherches.yml qui débloque la recette (absent : dès le départ).</span>
+<span class="c1"># duree :       secondes avant que le résultat arrive (absent : tout de suite).</span>
+<span class="c1"># effet :       texte montré au joueur ; {cle|format} y est remplacé par la valeur de reglages.yml (voir Reglages.texte).</span>
+<span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1</span>
+
+<span class="nt">etabli</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">categorie</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Chauffage</span>
+<span class="w">    </span><span class="nt">icone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">CAMPFIRE</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Nourrir le générateur.</span>
+<span class="w">    </span><span class="nt">recettes</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">BRIQUETTE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Brûle</span><span class="nv"> </span><span class="s">{combustibles.BRIQUETTE|duree}</span><span class="nv"> </span><span class="s">dans</span><span class="nv"> </span><span class="s">le</span><span class="nv"> </span><span class="s">générateur."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">PAPER</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Papier</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">STICK</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bâton</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">CHARCOAL</span>
+<span class="w">        </span><span class="nt">quantite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">3</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Une</span><span class="nv"> </span><span class="s">bûche</span><span class="nv"> </span><span class="s">brûle</span><span class="nv"> </span><span class="s">{combustibles.tag:logs|duree},</span><span class="nv"> </span><span class="s">un</span><span class="nv"> </span><span class="s">charbon</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">bois</span><span class="nv"> </span><span class="s">{combustibles.CHARCOAL|duree}."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="nv">logs</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bûches</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">CAMPFIRE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Chauffe</span><span class="nv"> </span><span class="s">{feu.rayon}</span><span class="nv"> </span><span class="s">blocs</span><span class="nv"> </span><span class="s">autour</span><span class="nv"> </span><span class="s">pendant</span><span class="nv"> </span><span class="s">{feu.duree_s|duree},</span><span class="nv"> </span><span class="s">loin</span><span class="nv"> </span><span class="s">du</span><span class="nv"> </span><span class="s">générateur.</span><span class="nv"> </span><span class="s">Se</span><span class="nv"> </span><span class="s">pose</span><span class="nv"> </span><span class="s">allumé."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">STICK</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bâton</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">combustible</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">categorie</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Nourriture et soins</span>
+<span class="w">    </span><span class="nt">icone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">GLISTERING_MELON_SLICE</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="s">"Manger</span><span class="nv"> </span><span class="s">chaud,</span><span class="nv"> </span><span class="s">se</span><span class="nv"> </span><span class="s">soigner</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">rester</span><span class="nv"> </span><span class="s">debout</span><span class="nv"> </span><span class="s">jusqu'aux</span><span class="nv"> </span><span class="s">secours."</span>
+<span class="w">    </span><span class="nt">recettes</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">BANDAGE</span>
+<span class="w">        </span><span class="nt">quantite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Clic</span><span class="nv"> </span><span class="s">droit</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">rend</span><span class="nv"> </span><span class="s">{soins.bandage_pv|coeurs}."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">TISSU</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">TROUSSE_SOIN</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Clic</span><span class="nv"> </span><span class="s">droit</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">rend</span><span class="nv"> </span><span class="s">{soins.trousse_pv|coeurs},</span><span class="nv"> </span><span class="s">soigne</span><span class="nv"> </span><span class="s">poison</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">maux."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">BANDAGE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">TISSU</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">etau</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SOUPE_CHAUDE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Nourrit</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">réchauffe</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">+{consommables.soupe_chaleur}</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">chaleur."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">CONSERVE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">BOWL</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bol</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">combustible</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">special</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ragout_viande</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Deux</span><span class="nv"> </span><span class="s">ragoûts</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">viande</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">nourrissent,</span><span class="nv"> </span><span class="s">réchauffent</span><span class="nv"> </span><span class="s">(+{consommables.soupe_chaleur}</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">chaleur)</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">soignent</span><span class="nv"> </span><span class="s">{consommables.ragout_viande_pv|coeurs}</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">{consommables.ragout_viande_s}</span><span class="nv"> </span><span class="s">s.</span><span class="nv"> </span><span class="s">Chasse</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pêche</span><span class="nv"> </span><span class="s">valent</span><span class="nv"> </span><span class="s">le</span><span class="nv"> </span><span class="s">coup."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">BEEF</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">PORKCHOP</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">MUTTON</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">CHICKEN</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">RABBIT</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">COD</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">SALMON</span><span class="p p-Indicator">],</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Viande ou poisson cru</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">BOWL</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bol</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">combustible</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">RAGOUT</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Chair</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">zombie</span><span class="nv"> </span><span class="s">bouillie</span><span class="nv"> </span><span class="s">longtemps</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">mangeable,</span><span class="nv"> </span><span class="s">mais</span><span class="nv"> </span><span class="s">il</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">faut</span><span class="nv"> </span><span class="s">beaucoup."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">ROTTEN_FLESH</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Chair de zombie</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">BOWL</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bol</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">combustible</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SOUPE_CHAUDE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Soupe</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">légumes,</span><span class="nv"> </span><span class="s">sans</span><span class="nv"> </span><span class="s">conserve."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">POTATO</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">CARROT</span><span class="p p-Indicator">],</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Pomme de terre ou carotte</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">BOWL</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bol</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">combustible</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">marmite</span>
+
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">categorie</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Matériel</span>
+<span class="w">    </span><span class="nt">icone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">IRON_AXE</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Couper, creuser, explorer.</span>
+<span class="w">    </span><span class="nt">recettes</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">IRON_AXE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Abat les arbres bien plus vite.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">STICK</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bâton</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">IRON_PICKAXE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Creuse la pierre et le minerai.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">STICK</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bâton</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">etau</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">special</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">carte</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Sur</span><span class="nv"> </span><span class="s">toi,</span><span class="nv"> </span><span class="s">note</span><span class="nv"> </span><span class="s">ce</span><span class="nv"> </span><span class="s">que</span><span class="nv"> </span><span class="s">tu</span><span class="nv"> </span><span class="s">explores.</span><span class="nv"> </span><span class="s">Clic</span><span class="nv"> </span><span class="s">droit</span><span class="nv"> </span><span class="s">sur</span><span class="nv"> </span><span class="s">le</span><span class="nv"> </span><span class="s">panneau</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">la</span><span class="nv"> </span><span class="s">base</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">carte</span><span class="nv"> </span><span class="s">commune."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">PAPER</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Papier</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">COAL</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">CHARCOAL</span><span class="p p-Indicator">],</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Charbon</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">categorie</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Conversion</span>
+<span class="w">    </span><span class="nt">icone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">IRON_INGOT</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Changer un matériau en un autre.</span>
+<span class="w">    </span><span class="nt">recettes</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">IRON_INGOT</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Refondre</span><span class="nv"> </span><span class="s">beaucoup</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">ferraille</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">un</span><span class="nv"> </span><span class="s">lingot</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">fer.</span><span class="nv"> </span><span class="s">Cher,</span><span class="nv"> </span><span class="s">mais</span><span class="nv"> </span><span class="s">le</span><span class="nv"> </span><span class="s">fer</span><span class="nv"> </span><span class="s">est</span><span class="nv"> </span><span class="s">rare."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">8</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">combustible</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">duree</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">60</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FERRAILLE</span>
+<span class="w">        </span><span class="nt">quantite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">6</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Fondre du fer en ferraille utile.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">IRON_INGOT</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Lingot de fer</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">TISSU</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ficelle tissée.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">STRING</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Ficelle</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tissage</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">TISSU</span>
+<span class="w">        </span><span class="nt">quantite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Laine découpée.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="nv">wool</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Laine</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tissage</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PIECES_MECANIQUES</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Démonter de la ferraille et des vis en une pièce mécanique.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">categorie</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Équipement</span>
+<span class="w">    </span><span class="nt">icone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">LEATHER_CHESTPLATE</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="s">"Bonnet</span><span class="nv"> </span><span class="s">{vetements.BONNET|moins},</span><span class="nv"> </span><span class="s">manteau</span><span class="nv"> </span><span class="s">{vetements.MANTEAU|moins},</span><span class="nv"> </span><span class="s">pantalon</span><span class="nv"> </span><span class="s">{vetements.PANTALON|moins},</span><span class="nv"> </span><span class="s">bottes</span><span class="nv"> </span><span class="s">{vetements.BOTTES|moins}</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">froid.</span><span class="nv"> </span><span class="s">Le</span><span class="nv"> </span><span class="s">cuir</span><span class="nv"> </span><span class="s">ordinaire</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">{vetements.cuir_vanilla|moins}."</span>
+<span class="w">    </span><span class="nt">recettes</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">BONNET</span>
+<span class="w">        </span><span class="nt">couleur</span><span class="p">:</span><span class="w"> </span><span class="s">"9c3b2a"</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"À</span><span class="nv"> </span><span class="s">porter</span><span class="nv"> </span><span class="s">sur</span><span class="nv"> </span><span class="s">la</span><span class="nv"> </span><span class="s">tête</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">{vetements.BONNET|moins}</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">froid."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">TISSU</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="nv">wool</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Laine</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">MANTEAU</span>
+<span class="w">        </span><span class="nt">couleur</span><span class="p">:</span><span class="w"> </span><span class="s">"5a4636"</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"À</span><span class="nv"> </span><span class="s">porter</span><span class="nv"> </span><span class="s">sur</span><span class="nv"> </span><span class="s">le</span><span class="nv"> </span><span class="s">torse</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">{vetements.MANTEAU|moins}</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">froid."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">TISSU</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">5</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="nv">wool</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Laine</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">etau</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PANTALON</span>
+<span class="w">        </span><span class="nt">couleur</span><span class="p">:</span><span class="w"> </span><span class="s">"3e4a52"</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"À</span><span class="nv"> </span><span class="s">porter</span><span class="nv"> </span><span class="s">aux</span><span class="nv"> </span><span class="s">jambes</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">{vetements.PANTALON|moins}</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">froid."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">TISSU</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="nv">wool</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Laine</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">etau</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">BOTTES</span>
+<span class="w">        </span><span class="nt">couleur</span><span class="p">:</span><span class="w"> </span><span class="s">"4a3426"</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"À</span><span class="nv"> </span><span class="s">porter</span><span class="nv"> </span><span class="s">aux</span><span class="nv"> </span><span class="s">pieds</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">{vetements.BOTTES|moins}</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">froid."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">TISSU</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">LEATHER</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Cuir</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">categorie</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Construction</span>
+<span class="w">    </span><span class="nt">icone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">BRICKS</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="s">"À</span><span class="nv"> </span><span class="s">poser</span><span class="nv"> </span><span class="s">à</span><span class="nv"> </span><span class="s">la</span><span class="nv"> </span><span class="s">base</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">atelier,</span><span class="nv"> </span><span class="s">porte,</span><span class="nv"> </span><span class="s">barbelés,</span><span class="nv"> </span><span class="s">murs."</span>
+<span class="w">    </span><span class="nt">recettes</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">special</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">atelier</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Fabrique les postes (couture, armurier, meule) et les objets avancés.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">PIECES_MECANIQUES</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">atelier_meca</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">IRON_DOOR</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Seule une Brute la casse.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">portes</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">BARBELES</span>
+<span class="w">        </span><span class="nt">quantite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Posés</span><span class="nv"> </span><span class="s">au</span><span class="nv"> </span><span class="s">sol</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">comme</span><span class="nv"> </span><span class="s">une</span><span class="nv"> </span><span class="s">toile</span><span class="nv"> </span><span class="s">d'araignée,</span><span class="nv"> </span><span class="s">mais</span><span class="nv"> </span><span class="s">ils</span><span class="nv"> </span><span class="s">blessent.</span><span class="nv"> </span><span class="s">S'usent</span><span class="nv"> </span><span class="s">sous</span><span class="nv"> </span><span class="s">les</span><span class="nv"> </span><span class="s">zombies."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">barbeles</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">MUR_BOIS</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Pan</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">3x3</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">planches,</span><span class="nv"> </span><span class="s">posé</span><span class="nv"> </span><span class="s">d'un</span><span class="nv"> </span><span class="s">coup</span><span class="nv"> </span><span class="s">(plan</span><span class="nv"> </span><span class="s">fantôme</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">main).</span><span class="nv"> </span><span class="s">Les</span><span class="nv"> </span><span class="s">zombies</span><span class="nv"> </span><span class="s">le</span><span class="nv"> </span><span class="s">cassent</span><span class="nv"> </span><span class="s">vite."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">tag</span><span class="p">:</span><span class="w"> </span><span class="nv">planks</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Planches</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">STICK</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Bâton</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">MUR_PIERRE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Pan</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">3x3</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">briques</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">pierre</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">tient</span><span class="nv"> </span><span class="s">deux</span><span class="nv"> </span><span class="s">fois</span><span class="nv"> </span><span class="s">plus</span><span class="nv"> </span><span class="s">que</span><span class="nv"> </span><span class="s">le</span><span class="nv"> </span><span class="s">bois."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">COBBLESTONE</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">STONE</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">COBBLED_DEEPSLATE</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">DEEPSLATE</span><span class="p p-Indicator">],</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Pierre</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">5</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">MUR_FER</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Pan</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">3x3</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">fer</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">seule</span><span class="nv"> </span><span class="s">une</span><span class="nv"> </span><span class="s">Brute</span><span class="nv"> </span><span class="s">le</span><span class="nv"> </span><span class="s">casse,</span><span class="nv"> </span><span class="s">la</span><span class="nv"> </span><span class="s">dynamite</span><span class="nv"> </span><span class="s">des</span><span class="nv"> </span><span class="s">Sapeurs</span><span class="nv"> </span><span class="s">ne</span><span class="nv"> </span><span class="s">l'entame</span><span class="nv"> </span><span class="s">pas."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">6</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mur</span>
+
+<span class="nt">atelier</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">categorie</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Postes</span>
+<span class="w">    </span><span class="nt">icone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">SMITHING_TABLE</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="s">"À</span><span class="nv"> </span><span class="s">poser</span><span class="nv"> </span><span class="s">à</span><span class="nv"> </span><span class="s">la</span><span class="nv"> </span><span class="s">base.</span><span class="nv"> </span><span class="s">Chacun</span><span class="nv"> </span><span class="s">a</span><span class="nv"> </span><span class="s">sa</span><span class="nv"> </span><span class="s">fenêtre."</span>
+<span class="w">    </span><span class="nt">recettes</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">POSTE_COUTURE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Doublures et reprises des vêtements.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">TISSU</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tissage</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ARMURERIE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Entretien des armes à feu, munitions.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">PIECES_MECANIQUES</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">atelier_meca</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">MEULE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Répare armes de mêlée et outils.</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">3</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">STONE</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">COBBLESTONE</span><span class="p p-Indicator">],</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Pierre</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">atelier_meca</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">categorie</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Radio</span>
+<span class="w">    </span><span class="nt">icone</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">LIGHTNING_ROD</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="s">"Le</span><span class="nv"> </span><span class="s">radar</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">les</span><span class="nv"> </span><span class="s">talkies</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">la</span><span class="nv"> </span><span class="s">carte</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">direct."</span>
+<span class="w">    </span><span class="nt">recettes</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">TALKIE_WALKIE</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"Clic</span><span class="nv"> </span><span class="s">droit</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">la</span><span class="nv"> </span><span class="s">carte</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">direct,</span><span class="nv"> </span><span class="s">dès</span><span class="nv"> </span><span class="s">qu'un</span><span class="nv"> </span><span class="s">radar</span><span class="nv"> </span><span class="s">est</span><span class="nv"> </span><span class="s">posé."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">antenne</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">RADAR</span>
+<span class="w">        </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="s">"À</span><span class="nv"> </span><span class="s">poser</span><span class="nv"> </span><span class="s">:</span><span class="nv"> </span><span class="s">une</span><span class="nv"> </span><span class="s">antenne</span><span class="nv"> </span><span class="s">de</span><span class="nv"> </span><span class="s">6</span><span class="nv"> </span><span class="s">blocs.</span><span class="nv"> </span><span class="s">Les</span><span class="nv"> </span><span class="s">talkies</span><span class="nv"> </span><span class="s">captent</span><span class="nv"> </span><span class="s">sur</span><span class="nv"> </span><span class="s">toute</span><span class="nv"> </span><span class="s">la</span><span class="nv"> </span><span class="s">carte."</span>
+<span class="w">        </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">6</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">4</span><span class="p p-Indicator">}</span>
+<span class="w">          </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">PIECES_MECANIQUES</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">        </span><span class="nt">recherche</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">antenne</span>
+
+<span class="c1"># Établi d'armurier (poste ARMURERIE) : munitions.</span>
+<span class="nt">armurerie</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">BALLE</span>
+<span class="w">    </span><span class="nt">quantite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">3</span>
+<span class="w">    </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Munitions du revolver.</span>
+<span class="w">    </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">GUNPOWDER</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Poudre à canon</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">CARTOUCHE</span>
+<span class="w">    </span><span class="nt">quantite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2</span>
+<span class="w">    </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Munitions du fusil de chasse.</span>
+<span class="w">    </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">TISSU</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">GUNPOWDER</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Poudre à canon</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">BALLE_LONGUE</span>
+<span class="w">    </span><span class="nt">quantite</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">2</span>
+<span class="w">    </span><span class="nt">effet</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Munitions du fusil à lunette.</span>
+<span class="w">    </span><span class="nt">ingredients</span><span class="p">:</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">FERRAILLE</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">objet</span><span class="p">:</span><span class="w"> </span><span class="nv">VIS</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">item</span><span class="p">:</span><span class="w"> </span><span class="nv">GUNPOWDER</span><span class="p p-Indicator">,</span><span class="nt"> nom</span><span class="p">:</span><span class="w"> </span><span class="nv">Poudre à canon</span><span class="p p-Indicator">,</span><span class="nt"> n</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+</code></pre></div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Retour en haut de la page
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
+        
+          
+          <a href="../marchand-yml/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: Tous les réglages : marchand.yml">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Précédent
+              </span>
+              <div class="md-ellipsis">
+                Tous les réglages : marchand.yml
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../contribuer/" class="md-footer__link md-footer__link--next" aria-label="Suivant: Contribuer au wiki">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Suivant
+              </span>
+              <div class="md-ellipsis">
+                Contribuer au wiki
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Les chiffres de ce wiki sont lus dans les réglages du plugin à chaque build.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "navigation.instant", "search.suggest", "search.highlight", "content.tooltips", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

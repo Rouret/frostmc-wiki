@@ -1,0 +1,4228 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Chaque clé de plugin/resources/reglages.yml, avec sa valeur et le commentaire écrit à côté dans le fichier. Les listes « par jour » ont une valeur par…">
+      
+      
+      
+        <link rel="canonical" href="https://rouret.github.io/frostmc-wiki/reference/reglages/">
+      
+      
+        <link rel="prev" href="../versions/">
+      
+      
+        <link rel="next" href="../recherches-yml/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../images/icone.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Tous les réglages : reglages.yml - Wiki FrostMc</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../css/frostmc.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wiki FrostMc">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Tous les réglages : reglages.yml | Wiki FrostMc">
+  <meta property="og:description" content="Chaque clé de plugin/resources/reglages.yml, avec sa valeur et le commentaire écrit à côté dans le fichier. Les listes « par jour » ont une valeur par…">
+  <meta property="og:url" content="https://rouret.github.io/frostmc-wiki/reference/reglages/">
+  <meta property="og:image" content="https://rouret.github.io/frostmc-wiki/images/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@RouretLucas">
+  <meta name="twitter:title" content="Tous les réglages : reglages.yml | Wiki FrostMc">
+  <meta name="twitter:description" content="Chaque clé de plugin/resources/reglages.yml, avec sa valeur et le commentaire écrit à côté dans le fichier. Les listes « par jour » ont une valeur par…">
+  <meta name="twitter:image" content="https://rouret.github.io/frostmc-wiki/images/partage.png">
+  
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tous-les-reglages-reglagesyml" class="md-skip">
+          Aller au contenu
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+        <aside class="md-banner">
+          <div class="md-banner__inner md-grid md-typeset">
+            
+            
+  Serveur en développement : il ne tourne qu'en local pour l'instant. Intéressé ?
+  Écrivez-moi sur <a href="https://x.com/RouretLucas">X (Twitter)</a>.
+
+          </div>
+          
+        </aside>
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href="../.." title="Wiki FrostMc" class="md-header__button md-logo" aria-label="Wiki FrostMc" data-md-component="logo">
+      
+  <img src="../../images/icone.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Wiki FrostMc
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tous les réglages : reglages.yml
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Passer en mode sombre"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Passer en mode sombre" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Passer en mode clair"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Passer en mode clair" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Rechercher" placeholder="Rechercher" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Recherche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Effacer" aria-label="Effacer" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialisation de la recherche
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Wiki FrostMc" class="md-nav__button md-logo" aria-label="Wiki FrostMc" data-md-component="logo">
+      
+  <img src="../../images/icone.png" alt="logo">
+
+    </a>
+    Wiki FrostMc
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accueil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Survivre
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Survivre
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/aviateur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'histoire et le vieil aviateur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/but/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le but
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/froid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le froid
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/se-rechauffer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Se réchauffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/tempetes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les tempêtes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/vetements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vêtements, skis et patins
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/soins-nourriture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soins et nourriture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../survivre/a-terre/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    À terre et mort
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    La base
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    La base
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/generateur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le générateur
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/recherches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les recherches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/etabli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'établi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/atelier/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atelier mécanique et postes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/coffres/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les coffres de la base
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/defense/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Défendre la base
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../base/objets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les objets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explorer
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Explorer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/fouille/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fouille et butin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/chances/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chances : lieux et butin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/lieux/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les lieux
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/souterrains/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les souterrains
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/camps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les villages occupés
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/carte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Carte, radar et talkies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../explorer/marchand/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le marchand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les menaces
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Les menaces
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/zombies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les zombies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/sieges/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les sièges et le Colosse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../menaces/armes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les armes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    La partie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    La partie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/deroulement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Une partie, jour par jour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/difficulte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Difficulté
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/interface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    L'écran et les sons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/succes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Les succès
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/lobby/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Le lobby
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../partie/commandes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commandes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Référence
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Référence
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../equilibrage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    État du jeu et équilibrage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../versions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Journal des versions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : reglages.yml
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : reglages.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="Sur cette page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Sur cette page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#partie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        partie
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#difficulte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        difficulte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#froid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        froid
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#faim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        faim
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generateur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        generateur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casse_mecanique" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        casse_mecanique
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#moutons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        moutons
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chaleur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        chaleur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#depart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        depart
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#feu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        feu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#poele" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        poele
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lave" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        lave
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#combustibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        combustibles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vetements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        vetements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#glisse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        glisse
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tissage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tissage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#detresse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        detresse
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#postes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        postes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#soins" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        soins
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#barbeles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        barbeles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#consommables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        consommables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#repos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        repos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aterre" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        aterre
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tempetes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tempetes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recherches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        recherches
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zombies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        zombies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sieges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sieges
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#carte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        carte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#armes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        armes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#armes_feu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        armes_feu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#camps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        camps
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recherches-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : recherches.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loot-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : loot.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../marchand-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : marchand.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recettes-yml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tous les réglages : recettes.yml
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contribuer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contribuer au wiki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="Sur cette page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Sur cette page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#partie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        partie
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#difficulte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        difficulte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#froid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        froid
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#faim" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        faim
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#generateur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        generateur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#casse_mecanique" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        casse_mecanique
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#moutons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        moutons
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chaleur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        chaleur
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#depart" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        depart
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#feu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        feu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#poele" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        poele
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lave" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        lave
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#combustibles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        combustibles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vetements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        vetements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#glisse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        glisse
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tissage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tissage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#detresse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        detresse
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#postes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        postes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#soins" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        soins
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#barbeles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        barbeles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#consommables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        consommables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#repos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        repos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aterre" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        aterre
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tempetes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tempetes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recherches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        recherches
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zombies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        zombies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sieges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sieges
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#carte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        carte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#armes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        armes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#armes_feu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        armes_feu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#camps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        camps
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="tous-les-reglages-reglagesyml">Tous les réglages : reglages.yml<a class="headerlink" href="#tous-les-reglages-reglagesyml" title="Permanent link">&para;</a></h1>
+<p>Chaque clé de <code>plugin/resources/reglages.yml</code>, avec sa valeur et le commentaire écrit à côté dans le fichier. Les listes « par jour » ont une valeur par jour, du jour 1 au dernier jour.</p>
+<h2 id="partie">partie<a class="headerlink" href="#partie" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>jours</code></td>
+<td><code>15</code></td>
+<td>la fusée doit partir avant la fin du 15e jour</td>
+</tr>
+<tr>
+<td><code>pause_si_personne</code></td>
+<td><code>true</code></td>
+<td>plus personne en ligne : le temps et le générateur s'arrêtent</td>
+</tr>
+<tr>
+<td><code>kit_arrivee_jusqu_au_jour</code></td>
+<td><code>6</code></td>
+<td>un joueur qui arrive en cours de partie reçoit un petit kit jusqu'à ce jour</td>
+</tr>
+<tr>
+<td><code>temperature_arrivee</code></td>
+<td><code>14</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>temperature_max_retour</code></td>
+<td><code>10</code></td>
+<td>retour de déconnexion hors du rayon : au plus cette température</td>
+</tr>
+<tr>
+<td><code>fuite_combat_s</code></td>
+<td><code>10</code></td>
+<td>se déconnecter moins de N s après des dégâts tue le joueur</td>
+</tr>
+<tr>
+<td><code>attente_rayon</code></td>
+<td><code>10</code></td>
+<td>avant /froid start : bordure de 10 blocs autour du générateur (panneau de la carte compris)</td>
+</tr>
+<tr>
+<td><code>temperatures_exterieures</code></td>
+<td><code>[-20, -22, -24, -27, -30, -33, -36, -39, -42, -45, -48, -51, -54, -57, -60]</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="difficulte">difficulte<a class="headerlink" href="#difficulte" title="Permanent link">&para;</a></h2>
+<p>Difficulté choisie à /froid start [facile|normal|difficile|hardcore] (normal par défaut). Chaque valeur multiplie : froid : la perte de chaleur ; zombies_pv / zombies_degats : zombies et pillards des camps (sièges compris) ; boss_pv / boss_degats : chefs de camp et Colosse ; sieges_nombre : assaillants par nuit ; sieges_degats : dégâts au générateur ; soin : bandages, trousses, médicaments et toute régénération.</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>facile</code></td>
+<td><code>{froid: 0.85, zombies_pv: 0.7, zombies_degats: 0.6, boss_pv: 0.7, boss_degats: 0.7, sieges_nombre: 0.7, sieges_degats: 0.6, soin: 1.5}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>normal</code></td>
+<td><code>{froid: 1.0,  zombies_pv: 1.0, zombies_degats: 1.0, boss_pv: 1.0, boss_degats: 1.0, sieges_nombre: 1.0, sieges_degats: 1.0, soin: 1.0}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>difficile</code></td>
+<td><code>{froid: 1.1,  zombies_pv: 1.5, zombies_degats: 1.4, boss_pv: 1.6, boss_degats: 1.4, sieges_nombre: 1.4, sieges_degats: 1.4, soin: 0.4}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>hardcore</code></td>
+<td><code>{froid: 1.2,  zombies_pv: 2.0, zombies_degats: 1.8, boss_pv: 2.2, boss_degats: 1.8, sieges_nombre: 1.8, sieges_degats: 1.8, soin: 0.2}</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="froid">froid<a class="headerlink" href="#froid" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>perte_base</code></td>
+<td><code>0.05</code></td>
+<td>degrés perdus par seconde au bord de la zone chauffée (0.1 avant : trop dur)</td>
+</tr>
+<tr>
+<td><code>perte_par_bloc_hors_zone</code></td>
+<td><code>0.025</code></td>
+<td>+2,5 % par bloc au-delà du bord (1/40)</td>
+</tr>
+<tr>
+<td><code>nuit</code></td>
+<td><code>1.5</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>toit</code></td>
+<td><code>0.5</code></td>
+<td>sous un toit (recherche Calfeutrage : 0, plus aucune perte)</td>
+</tr>
+<tr>
+<td><code>toit_y_min</code></td>
+<td><code>-64</code></td>
+<td>bonus de toit partout, sous terre compris (50 avant : pas de bunker)</td>
+</tr>
+<tr>
+<td><code>perte_par_jour</code></td>
+<td><code>[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]</code></td>
+<td>froid constant (avant : +6 % par jour, jusqu'à 1.36)</td>
+</tr>
+<tr>
+<td><code>gain_au_chaud</code></td>
+<td><code>1</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="faim">faim<a class="headerlink" href="#faim" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>vitesse</code></td>
+<td><code>0.9</code></td>
+<td>la faim descend 10 % moins vite qu'en vanilla</td>
+</tr>
+</tbody>
+</table>
+<h2 id="generateur">generateur<a class="headerlink" href="#generateur" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>depart</code></td>
+<td><code>{COAL: 4, BRIQUETTE: 1}</code></td>
+<td>dans le stock au lancement : 4 × 40 s + 120 s = 4 min 40 de chaleur</td>
+</tr>
+<tr>
+<td><code>distance_min_camp</code></td>
+<td><code>160</code></td>
+<td>le générateur ne se pose jamais à moins de 160 blocs d'un camp de pillards</td>
+</tr>
+<tr>
+<td><code>cartes_par_caisse</code></td>
+<td><code>2</code></td>
+<td>cartes d'expédition dans chaque caisse du départ (2 caisses : 4 cartes)</td>
+</tr>
+<tr>
+<td><code>rayon</code></td>
+<td><code>25</code></td>
+<td>recherches : 31, 38, 46</td>
+</tr>
+<tr>
+<td><code>rendement</code></td>
+<td><code>1.0</code></td>
+<td>multiplicateur de consommation (recherches : 0.85, 0.72, 0.60)</td>
+</tr>
+<tr>
+<td><code>surconso_par_bloc_de_rayon</code></td>
+<td><code>0.007</code></td>
+<td>chaque bloc de rayon au-delà de 25 coûte 0,7 % (≈ 5 % par niveau)</td>
+</tr>
+<tr>
+<td><code>conso_par_jour</code></td>
+<td><code>[1.0, 1.05, 1.1, 1.16, 1.22, 1.3, 1.38, 1.47, 1.56, 1.66, 1.77, 1.88, 2.0, 2.15, 2.3]</code></td>
+<td>même pente qu'en 7 jours, étalée sur 15</td>
+</tr>
+<tr>
+<td><code>conso_joueurs_base</code></td>
+<td><code>0.5</code></td>
+<td>g(N) = base + par_joueur × N vivants en ligne, plafonné</td>
+</tr>
+<tr>
+<td><code>conso_par_joueur</code></td>
+<td><code>0.25</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>conso_joueurs_max</code></td>
+<td><code>3.0</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>conso_joueurs_min</code></td>
+<td><code>1.0</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>integrite_max</code></td>
+<td><code>100</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>reparation_panne</code></td>
+<td><code>{FERRAILLE: 6, PIECES_MECANIQUES: 2}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>points_par_ferraille</code></td>
+<td><code>10</code></td>
+<td>réparation partielle : 1 ferraille rend 10 points d'intégrité</td>
+</tr>
+</tbody>
+</table>
+<h2 id="casse_mecanique">casse_mecanique<a class="headerlink" href="#casse_mecanique" title="Permanent link">&para;</a></h2>
+<p>CasseMecanique.java : casser un bloc de métal (survie) ou user jusqu'à la casse un outil</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ferraille</code></td>
+<td><code>1</code></td>
+<td>ou une armure en métal ne donne plus l'objet vanilla mais de la ferraille toujours</td>
+</tr>
+<tr>
+<td><code>chance_vis</code></td>
+<td><code>0.10</code></td>
+<td>en plus : 1 vis et boulons</td>
+</tr>
+<tr>
+<td><code>chance_pieces</code></td>
+<td><code>0.001</code></td>
+<td>en plus : 1 pièce mécanique</td>
+</tr>
+<tr>
+<td><code>blocs</code></td>
+<td><code>[IRON_BARS, IRON_CHAIN, RAIL, POWERED_RAIL, DETECTOR_RAIL, ACTIVATOR_RAIL, LANTERN, SOUL_LANTERN,</code> CAULDRON, WATER_CAULDRON, LAVA_CAULDRON, POWDER_SNOW_CAULDRON, HOPPER, ANVIL, CHIPPED_ANVIL, DAMAGED_ANVIL, IRON_DOOR, IRON_TRAPDOOR, HEAVY_WEIGHTED_PRESSURE_PLATE, TRIPWIRE_HOOK, LIGHTNING_ROD, IRON_BLOCK, GRINDSTONE, LEVER, REDSTONE_LAMP, BREWING_STAND, BELL]</td>
+<td></td>
+</tr>
+<tr>
+<td><code>outils</code></td>
+<td><code>[SHEARS, FLINT_AND_STEEL, IRON_SHOVEL, IRON_HOE, IRON_SWORD, IRON_AXE, IRON_PICKAXE,</code> IRON_HELMET, IRON_CHESTPLATE, IRON_LEGGINGS, IRON_BOOTS, CHAINMAIL_HELMET, CHAINMAIL_CHESTPLATE, CHAINMAIL_LEGGINGS, CHAINMAIL_BOOTS]</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="moutons">moutons<a class="headerlink" href="#moutons" title="Permanent link">&para;</a></h2>
+<p>troupeaux posés à la génération de la carte (Troupeaux.java) : la laine habille</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_par_chunk</code></td>
+<td><code>0.035</code></td>
+<td>environ 70 troupeaux sur une carte entière</td>
+</tr>
+<tr>
+<td><code>taille_min</code></td>
+<td><code>2</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>taille_max</code></td>
+<td><code>4</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>part_blancs</code></td>
+<td><code>0.8</code></td>
+<td>les autres sont gris clair, gris, bruns ou noirs</td>
+</tr>
+</tbody>
+</table>
+<h2 id="chaleur">chaleur<a class="headerlink" href="#chaleur" title="Permanent link">&para;</a></h2>
+<p>ce que le générateur allumé fait au terrain de sa zone (Chaleur.java)</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fonte_par_seconde</code></td>
+<td><code>40</code></td>
+<td>colonnes tirées au hasard chaque seconde : neige en couche et glace y fondent peu à peu</td>
+</tr>
+<tr>
+<td><code>pousse_froid</code></td>
+<td><code>0.5</code></td>
+<td>cultures hors de la zone (ou générateur éteint) : 2 fois moins vite que la normale</td>
+</tr>
+<tr>
+<td><code>pousse_chaud</code></td>
+<td><code>1.2</code></td>
+<td>cultures dans la zone d'un générateur allumé : 20 % plus vite que la normale</td>
+</tr>
+</tbody>
+</table>
+<h2 id="depart">depart<a class="headerlink" href="#depart" title="Permanent link">&para;</a></h2>
+<p>caisses autour du générateur au lancement (Depart.java)</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>caisses</code></td>
+<td><code>{2: 85, 3: 13, 4: 2}</code></td>
+<td>nombre de caisses : 2 le plus souvent, 3 rare, 4 très rare (poids)</td>
+</tr>
+<tr>
+<td><code>nourriture</code></td>
+<td><code>[CONSERVE 2, RAGOUT 1, BREAD 3, BAKED_POTATO 3]</code></td>
+<td>une seule tirée, dans une caisse au hasard</td>
+</tr>
+<tr>
+<td><code>soin</code></td>
+<td><code>[BANDAGE 2, MEDICAMENTS 1, TROUSSE_SOIN 1]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>armes</code></td>
+<td><code>[COUTEAU, BATTE, PIED_DE_BICHE, BARRE_FER]</code></td>
+<td>une arme de corps à corps au hasard</td>
+</tr>
+<tr>
+<td><code>bois</code></td>
+<td><code>SPRUCE_LOG 4-8</code></td>
+<td>dans chaque caisse</td>
+</tr>
+<tr>
+<td><code>nombre_extras</code></td>
+<td><code>1-2</code></td>
+<td>objets tirés dans extras, par caisse</td>
+</tr>
+<tr>
+<td><code>extras</code></td>
+<td><code>[TISSU 1-2, FERRAILLE 1-2, VIS 1-3, PAPER 2-4, STICK 2-4, CHARCOAL 1-2, STRING 1-3, BRIQUETTE 1]</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="feu">feu<a class="headerlink" href="#feu" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>duree_s</code></td>
+<td><code>180</code></td>
+<td>recherche Feu couvert : 300</td>
+</tr>
+<tr>
+<td><code>rayon</code></td>
+<td><code>4</code></td>
+<td>recherche Feu couvert : 5</td>
+</tr>
+</tbody>
+</table>
+<h2 id="poele">poele<a class="headerlink" href="#poele" title="Permanent link">&para;</a></h2>
+<p>poêles des maisons à cheminée (Poeles.java) : un petit chauffage loin du générateur</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>proportion</code></td>
+<td><code>0.4</code></td>
+<td>part des maisons à cheminée qui gardent leur poêle (tirée au 1er chargement)</td>
+</tr>
+<tr>
+<td><code>depart</code></td>
+<td><code>3</code></td>
+<td>bûches déjà dedans ; elles ne ressortent pas</td>
+</tr>
+<tr>
+<td><code>multiplicateur</code></td>
+<td><code>6</code></td>
+<td>un objet y brûle 6 fois plus longtemps qu'au générateur (bûche : 1 min)</td>
+</tr>
+<tr>
+<td><code>rayon</code></td>
+<td><code>5</code></td>
+<td>chauffe 5 blocs autour (la pièce), 3 blocs de haut au plus</td>
+</tr>
+<tr>
+<td><code>gain</code></td>
+<td><code>0.25</code></td>
+<td>degrés regagnés par seconde (générateur et feu de camp : 1)</td>
+</tr>
+<tr>
+<td><code>max</code></td>
+<td><code>14</code></td>
+<td>sur 20 : il ne réchauffe pas au-delà, sans faire perdre au-dessus</td>
+</tr>
+</tbody>
+</table>
+<h2 id="lave">lave<a class="headerlink" href="#lave" title="Permanent link">&para;</a></h2>
+<p>un lac de lave proche réchauffe (Chaleur.java) quand ni le générateur ni un feu ne chauffent</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rayon</code></td>
+<td><code>4</code></td>
+<td>blocs autour du joueur (2 sous les pieds, 3 au-dessus)</td>
+</tr>
+<tr>
+<td><code>sources_min</code></td>
+<td><code>12</code></td>
+<td>blocs de lave source à portée pour chauffer : un lac, pas quelques seaux (1 seau = 1 source)</td>
+</tr>
+<tr>
+<td><code>gain</code></td>
+<td><code>0.5</code></td>
+<td>degrés regagnés par seconde (poêle : 0.25, générateur et feu de camp : 1)</td>
+</tr>
+<tr>
+<td><code>max</code></td>
+<td><code>18</code></td>
+<td>sur 20 : elle ne réchauffe pas au-delà, sans faire perdre au-dessus</td>
+</tr>
+</tbody>
+</table>
+<h2 id="combustibles">combustibles<a class="headerlink" href="#combustibles" title="Permanent link">&para;</a></h2>
+<p>Secondes de chaleur dans le générateur. Liste blanche : ce qui n'est pas ici ne brûle pas. Clés : nom d'objet du jeu (BRIQUETTE…), nom d'item Minecraft (COAL…) ou « tag:logs » pour toutes les bûches.</p>
+<p>secondes de chaleur par objet ; liste triée et affichée au générateur (bouton Combustibles)</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BIDON_ESSENCE</code></td>
+<td><code>600</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>COAL_BLOCK</code></td>
+<td><code>360</code></td>
+<td>= 9 charbons</td>
+</tr>
+<tr>
+<td><code>BRIQUETTE</code></td>
+<td><code>120</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>DRIED_KELP_BLOCK</code></td>
+<td><code>100</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>BLAZE_ROD</code></td>
+<td><code>60</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>CHARCOAL</code></td>
+<td><code>45</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>COAL</code></td>
+<td><code>40</code> tag:logs: 10 tag:planks: 2</td>
+<td></td>
+</tr>
+<tr>
+<td><code>STICK</code></td>
+<td><code>1</code> tag:wooden_slabs: 1</td>
+<td></td>
+</tr>
+<tr>
+<td><code>autres_four</code></td>
+<td><code>3</code></td>
+<td>tout le reste de ce qui brûle dans un four vanilla (laine, outils en bois, coffres...)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="vetements">vetements<a class="headerlink" href="#vetements" title="Permanent link">&para;</a></h2>
+<p>multiplicateur de perte de chaleur par pièce portée</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BONNET</code></td>
+<td><code>0.88</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>MANTEAU</code></td>
+<td><code>0.75</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>PANTALON</code></td>
+<td><code>0.85</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>BOTTES</code></td>
+<td><code>0.88</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>SKIS</code></td>
+<td><code>0.94</code></td>
+<td>skis et patins se portent à la place des bottes (Glisse.java)</td>
+</tr>
+<tr>
+<td><code>PATINS</code></td>
+<td><code>0.92</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>cuir_vanilla</code></td>
+<td><code>0.95</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>facteur_recherche</code></td>
+<td><code>1.0</code></td>
+<td>bonus global des vêtements du jeu (aucune recherche ne le change : voir tissage)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="glisse">glisse<a class="headerlink" href="#glisse" title="Permanent link">&para;</a></h2>
+<p>skis et patins (Glisse.java) ; vitesses : 0.45 = +45 %, -0.35 = -35 % ; élan de 0 à 1 ; gains et pertes par tick</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>modele_3d</code></td>
+<td><code>false</code></td>
+<td>skis et lames en 3D sous les pieds (passager du joueur) : saccadé, désactivé</td>
+</tr>
+<tr>
+<td><code>seuil_pente</code></td>
+<td><code>0.12</code></td>
+<td>dénivelé / distance au-delà duquel on est en descente (ou en montée)</td>
+</tr>
+<tr>
+<td><code>virage_libre</code></td>
+<td><code>20</code></td>
+<td>degrés par tick sans perte d'élan ; au-delà, perte proportionnelle</td>
+</tr>
+<tr>
+<td><code>virage_perte</code></td>
+<td><code>0.08</code></td>
+<td>élan perdu par tranche de 45° de virage au-delà du virage libre</td>
+</tr>
+<tr>
+<td><code>skis_depart</code></td>
+<td><code>0.25</code></td>
+<td>vitesse à élan nul : déjà plus vite qu'en courant</td>
+</tr>
+<tr>
+<td><code>skis_max</code></td>
+<td><code>1.5</code></td>
+<td>vitesse à élan plein : en descente, on accélère jusque-là</td>
+</tr>
+<tr>
+<td><code>skis_gain_descente</code></td>
+<td><code>0.02</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>skis_gain_plat</code></td>
+<td><code>0.01</code></td>
+<td>pousser sur les bâtons...</td>
+</tr>
+<tr>
+<td><code>skis_elan_plat</code></td>
+<td><code>0.4</code></td>
+<td>...jusqu'à cet élan seulement</td>
+</tr>
+<tr>
+<td><code>skis_perte_montee</code></td>
+<td><code>0.02</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>skis_montee</code></td>
+<td><code>0.0</code></td>
+<td>en montée, jamais plus vite que ça (vitesse de marche)</td>
+</tr>
+<tr>
+<td><code>skis_frein</code></td>
+<td><code>0.08</code></td>
+<td>accroupi : chasse-neige</td>
+</tr>
+<tr>
+<td><code>skis_chasse_neige</code></td>
+<td><code>-0.4</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>skis_elan_sans_saut</code></td>
+<td><code>0.25</code></td>
+<td>lancé (ou en descente), on ne saute plus</td>
+</tr>
+<tr>
+<td><code>skis_saut_arret</code></td>
+<td><code>-0.6</code></td>
+<td>à l'arrêt : un petit bond seulement</td>
+</tr>
+<tr>
+<td><code>skis_hors_neige</code></td>
+<td><code>-0.2</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>patins_depart</code></td>
+<td><code>0.1</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>patins_max</code></td>
+<td><code>1.0</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>patins_gain</code></td>
+<td><code>0.025</code></td>
+<td>poussées en ligne droite</td>
+</tr>
+<tr>
+<td><code>patins_frein</code></td>
+<td><code>0.1</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>patins_saut</code></td>
+<td><code>-0.5</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>patins_hors_glace</code></td>
+<td><code>-0.4</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="tissage">tissage<a class="headerlink" href="#tissage" title="Permanent link">&para;</a></h2>
+<p>couture (Tissage.java, recherche « tissage ») : doublures cousues au poste de couture</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>doublures_max</code></td>
+<td><code>2</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>reduction_par_doublure</code></td>
+<td><code>0.05</code></td>
+<td>chaque doublure : 5 % de perte de chaleur en moins sur la pièce</td>
+</tr>
+<tr>
+<td><code>tissus_par_doublure</code></td>
+<td><code>[2, 3]</code></td>
+<td>1re doublure : 2 tissus, 2e : 3</td>
+</tr>
+</tbody>
+</table>
+<h2 id="detresse">detresse<a class="headerlink" href="#detresse" title="Permanent link">&para;</a></h2>
+<p>le but (Detresse.java) : trouver pistolet et fusée de détresse, tirer près du générateur</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>distance_min</code></td>
+<td><code>180</code></td>
+<td>cachés entre 180 et 340 blocs du générateur (l'un dans un camp de pillards, l'autre ailleurs)</td>
+</tr>
+<tr>
+<td><code>distance_max</code></td>
+<td><code>340</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>indices_niveaux</code></td>
+<td><code>2</code></td>
+<td>indices sur le panneau : la carte en 3 x 3 cases, puis chaque case qui contient un objet en 3 x 3 (2 niveaux)</td>
+</tr>
+<tr>
+<td><code>rayon_tir</code></td>
+<td><code>30</code></td>
+<td>la fusée se tire à moins de 30 blocs du générateur</td>
+</tr>
+<tr>
+<td><code>finale_s</code></td>
+<td><code>180</code></td>
+<td>après le tir : 3 min à tenir sous l'assaut, puis les secours (pluie de mortiers)</td>
+</tr>
+<tr>
+<td><code>assaut_vagues</code></td>
+<td><code>6</code></td>
+<td>l'assaut : 6 vagues forcées pendant ces 3 min, de toutes les directions...</td>
+</tr>
+<tr>
+<td><code>assaut_part</code></td>
+<td><code>0.6</code></td>
+<td>... chacune de 60 % du budget d'une nuit du jour en cours (au moins le jour 3)</td>
+</tr>
+<tr>
+<td><code>mortiers_s</code></td>
+<td><code>10</code></td>
+<td>la pluie de mortiers dure 10 s...</td>
+</tr>
+<tr>
+<td><code>mortiers_rayon</code></td>
+<td><code>48</code></td>
+<td>... autour du générateur ; la dernière salve tue tous les monstres à 96 blocs</td>
+</tr>
+</tbody>
+</table>
+<h2 id="postes">postes<a class="headerlink" href="#postes" title="Permanent link">&para;</a></h2>
+<p>postes spéciaux (Postes.java), fabriqués à l'Atelier mécanique</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>couture.reprise_tissu_max</code></td>
+<td><code>3</code></td>
+<td>repriser un vêtement très abîmé coûte 3 tissus (moins s'il l'est peu, 1 au moins)</td>
+</tr>
+<tr>
+<td><code>couture.decoupage_part</code></td>
+<td><code>0.5</code></td>
+<td>découper un vêtement rend la moitié des tissus qu'il a coûtés (recette + doublures), arrondi en dessous...</td>
+</tr>
+<tr>
+<td><code>couture.decoupage_min</code></td>
+<td><code>1</code></td>
+<td>... et au moins 1 (une pièce sans tissu dans sa recette ne rend rien)</td>
+</tr>
+<tr>
+<td><code>couture.usure_fouille_min</code></td>
+<td><code>0.35</code></td>
+<td>un vêtement trouvé en fouille est usé : entre 35 % et 80 % de sa durabilité perdue</td>
+</tr>
+<tr>
+<td><code>couture.usure_fouille_max</code></td>
+<td><code>0.8</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>meule.ferraille_max</code></td>
+<td><code>3</code></td>
+<td>réparer une arme ou un outil très usé : 3 ferrailles (1 au moins)</td>
+</tr>
+<tr>
+<td><code>armurerie.usure_tir</code></td>
+<td><code>{revolver: 1, fusil: 2, carabine: 1, fusil_lunette: 2}</code></td>
+<td>points d'état perdus par tir (sur 100)</td>
+</tr>
+<tr>
+<td><code>armurerie.seuil_enrayage</code></td>
+<td><code>40</code></td>
+<td>sous 40 % d'état, l'arme peut s'enrayer...</td>
+</tr>
+<tr>
+<td><code>armurerie.enrayage_max</code></td>
+<td><code>0.35</code></td>
+<td>... jusqu'à 35 % de chances par tir près de 0 ; à 0, elle ne tire plus</td>
+</tr>
+<tr>
+<td><code>armurerie.entretien_tissu</code></td>
+<td><code>1</code></td>
+<td>entretien complet : 1 tissu + 1 vis</td>
+</tr>
+<tr>
+<td><code>armurerie.entretien_vis</code></td>
+<td><code>1</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="soins">soins<a class="headerlink" href="#soins" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bandage_pv</code></td>
+<td><code>2</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>trousse_pv</code></td>
+<td><code>12</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="barbeles">barbeles<a class="headerlink" href="#barbeles" title="Permanent link">&para;</a></h2>
+<p>Barbelés posés (Posables) : dégâts toutes les 0,5 s à qui est dedans ; usure = coups portés aux zombies avant de céder.</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>degats_joueur</code></td>
+<td><code>1</code></td>
+<td>un demi-cœur, dès l'entrée puis toutes les 0,5 s</td>
+</tr>
+<tr>
+<td><code>degats_zombie</code></td>
+<td><code>3</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>usure_max</code></td>
+<td><code>24</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="consommables">consommables<a class="headerlink" href="#consommables" title="Permanent link">&para;</a></h2>
+<p>Consommables (clic droit). La régénération naturelle est coupée : les médicaments sont le seul soin lent.</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>medicaments_s</code></td>
+<td><code>20</code></td>
+<td>Régénération I : un demi-cœur toutes les 2,5 s, soit 4 cœurs</td>
+</tr>
+<tr>
+<td><code>energisante_s</code></td>
+<td><code>30</code></td>
+<td>Vitesse II</td>
+</tr>
+<tr>
+<td><code>energisante_contrecoup_s</code></td>
+<td><code>10</code></td>
+<td>puis Lenteur I et Faim</td>
+</tr>
+<tr>
+<td><code>ragout_viande_pv</code></td>
+<td><code>2</code></td>
+<td>ragoût de viande ou poisson cru : soigne 2 points de vie (1 cœur)...</td>
+</tr>
+<tr>
+<td><code>ragout_viande_s</code></td>
+<td><code>2</code></td>
+<td>...répartis sur 2 s</td>
+</tr>
+<tr>
+<td><code>soupe_chaleur</code></td>
+<td><code>8</code></td>
+<td>degrés de chaleur rendus par une soupe chaude ou un ragoût (de viande compris)</td>
+</tr>
+<tr>
+<td><code>chaufferette_chaleur</code></td>
+<td><code>6</code></td>
+<td>degrés de chaleur rendus par une chaufferette</td>
+</tr>
+</tbody>
+</table>
+<h2 id="repos">repos<a class="headerlink" href="#repos" title="Permanent link">&para;</a></h2>
+<p>Repos (Repos.java) : la vie remonte à la base, générateur allumé. 1 PV = un demi-cœur.</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>lit_pv</code></td>
+<td><code>1</code></td>
+<td>par seconde, couché dans un lit posé dans la zone du générateur</td>
+</tr>
+<tr>
+<td><code>zone_pv</code></td>
+<td><code>1</code></td>
+<td>debout dans la zone...</td>
+</tr>
+<tr>
+<td><code>zone_s</code></td>
+<td><code>10</code></td>
+<td>...toutes les 10 s</td>
+</tr>
+</tbody>
+</table>
+<h2 id="aterre">aterre<a class="headerlink" href="#aterre" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>secondes_relever</code></td>
+<td><code>5</code></td>
+<td>recherche Infirmerie : 3</td>
+</tr>
+<tr>
+<td><code>pv_releve</code></td>
+<td><code>6</code></td>
+<td>recherche Infirmerie : 10</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tempetes">tempetes<a class="headerlink" href="#tempetes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>annonce_s</code></td>
+<td><code>60</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="recherches">recherches<a class="headerlink" href="#recherches" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chaleur_par_palier</code></td>
+<td><code>[60, 120, 180, 240]</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="zombies">zombies<a class="headerlink" href="#zombies" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>plafond_base</code></td>
+<td><code>30</code></td>
+<td>zombies au plus dans le monde : base + par_joueur × vivants, borné par max</td>
+</tr>
+<tr>
+<td><code>plafond_par_joueur</code></td>
+<td><code>7</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>plafond_max</code></td>
+<td><code>100</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>autour_joueur_base</code></td>
+<td><code>8</code></td>
+<td>au plus base + autour_par_jour × jour zombies à moins de 48 blocs d'un joueur</td>
+</tr>
+<tr>
+<td><code>autour_par_jour</code></td>
+<td><code>0.5</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>periode_s</code></td>
+<td><code>30</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chance_jour</code></td>
+<td><code>0.25</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chance_horde</code></td>
+<td><code>0.12</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chance_horde_par_jour</code></td>
+<td><code>0.018</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>taille_horde</code></td>
+<td><code>3</code></td>
+<td>+ taille_horde_par_jour × jour</td>
+</tr>
+<tr>
+<td><code>taille_horde_par_jour</code></td>
+<td><code>0.5</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>portee_max</code></td>
+<td><code>40</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chance_butin</code></td>
+<td><code>0.05</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>sapeur_poudre_min</code></td>
+<td><code>1</code></td>
+<td>un Sapeur tué lâche 1 à 2 poudres à canon (munitions de l'armurier)</td>
+</tr>
+<tr>
+<td><code>sapeur_poudre_max</code></td>
+<td><code>2</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>pv_par_jour</code></td>
+<td><code>0.035</code></td>
+<td>PV × (1 + 0,035 × (jour − 1)) : + 49 % au jour 15</td>
+</tr>
+<tr>
+<td><code>degats_par_jour</code></td>
+<td><code>0.13</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>vitesse_max</code></td>
+<td><code>0.30</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>vitesse_par_jour</code></td>
+<td><code>0.04</code></td>
+<td>vitesse × (1 + 0,04 × (jour − 1)), plafonnée à vitesse_max ; un type peut avoir son propre vitesse_par_jour</td>
+</tr>
+<tr>
+<td><code>types</code></td>
+<td></td>
+<td>Archétypes. base : ZOMBIE, DROWNED, ZOMBIE_VILLAGER, HUSK. tete : item posé sur la tête (lisible de loin). jour : premier jour d'apparition. poids : chance relative. siege_seul : n'apparaît que pendant les sièges.</td>
+</tr>
+<tr>
+<td><code>types.rodeur</code></td>
+<td><code>{nom: Rôdeur,   base: ZOMBIE,          jour: 1, poids: 45, pv: 20, degats: 2,   vitesse: 0.23, echelle: 1.0,  recul: 0.0, armure: true,  points: 1}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>types.coureur</code></td>
+<td><code>{nom: Coureur,  base: ZOMBIE,          jour: 3, poids: 15, pv: 12, degats: 2,   vitesse: 0.30, echelle: 0.9,  recul: 0.0, armure: false, points: 1, tete: LEATHER_HELMET, vitesse_par_jour: 0}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>types.gele</code></td>
+<td><code>{nom: Gelé,     base: DROWNED,         jour: 3, poids: 15, pv: 18, degats: 2,   vitesse: 0.21, echelle: 1.0,  recul: 0.0, armure: false, points: 2, tete: PACKED_ICE, vol_chaleur: 3}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>types.brute</code></td>
+<td><code>{nom: Brute,    base: ZOMBIE,          jour: 5, poids: 10, pv: 50, degats: 5,   vitesse: 0.20, echelle: 1.3,  recul: 0.8, armure: false, points: 4, tete: IRON_HELMET}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>types.hurleur</code></td>
+<td><code>{nom: Hurleur,  base: ZOMBIE_VILLAGER, jour: 6, poids: 8,  pv: 14, degats: 1,   vitesse: 0.25, echelle: 1.0,  recul: 0.0, armure: false, points: 3}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>types.calcine</code></td>
+<td><code>{nom: Calciné,  base: HUSK,            jour: 8, poids: 7,  pv: 24, degats: 3,   vitesse: 0.24, echelle: 1.0,  recul: 0.0, armure: false, points: 3, tete: MAGMA_BLOCK, siege_seul: true}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>types.sapeur</code></td>
+<td><code>{nom: Sapeur,   base: ZOMBIE,          jour: 7, poids: 6,  pv: 16, degats: 2,   vitesse: 0.26, echelle: 1.0,  recul: 0.0, armure: false, points: 3, tete: TNT, siege_seul: true}</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="sieges">sieges<a class="headerlink" href="#sieges" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_par_nuit</code></td>
+<td><code>[0, 0, 1.0, 0.5, 0.7, 1.0, 0.6, 1.0, 0.7, 1.0, 0.8, 1.0, 1.0, 1.0, 1.0]</code></td>
+<td>Pas de siège les nuits 1 et 2 ; le Colosse vient la nuit colosse_nuit, en plus des vagues.</td>
+</tr>
+<tr>
+<td><code>budget_par_nuit</code></td>
+<td><code>[0, 0, 8, 10, 12, 14, 16, 19, 22, 25, 28, 32, 30, 36, 42]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>vagues_par_nuit</code></td>
+<td><code>[0, 0, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 2, 3, 3]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>directions_max</code></td>
+<td><code>[1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3]</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>colosse_nuit</code></td>
+<td><code>13</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>annonce_s</code></td>
+<td><code>60</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>annonce_si_tous_loin_s</code></td>
+<td><code>90</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>loin_s_blocs</code></td>
+<td><code>100</code></td>
+<td>au-delà, un joueur est « loin » du générateur</td>
+</tr>
+<tr>
+<td><code>ecart_vagues_s</code></td>
+<td><code>90</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>distance_apparition</code></td>
+<td><code>20</code></td>
+<td>blocs au-delà du rayon</td>
+</tr>
+<tr>
+<td><code>vivants_max</code></td>
+<td><code>40</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>degats_par_point</code></td>
+<td><code>0.25</code></td>
+<td>intégrité retirée par seconde et par point de zombie au contact</td>
+</tr>
+<tr>
+<td><code>calcine_carburant_s</code></td>
+<td><code>10</code></td>
+<td>combustible brûlé par seconde par un Calciné au contact</td>
+</tr>
+<tr>
+<td><code>alerte_si_personne_a</code></td>
+<td><code>96</code></td>
+<td>aucun joueur à moins de N blocs au lancement : alerte dans le chat (la vague se joue quand même)</td>
+</tr>
+<tr>
+<td><code>bloque_bond_s</code></td>
+<td><code>5</code></td>
+<td>assaillant qui ne se rapproche plus du générateur : il bondit toutes les N s</td>
+</tr>
+<tr>
+<td><code>bloque_rapprochement_s</code></td>
+<td><code>15</code></td>
+<td>toujours bloqué après N s : rapproché de quelques blocs au sol</td>
+</tr>
+<tr>
+<td><code>casse</code></td>
+<td></td>
+<td>Casse des blocs construits (posés à la main ou à la commande, pas le terrain naturel) : secondes pour un zombie seul, et pour une Brute.</td>
+</tr>
+<tr>
+<td><code>casse.tendre</code></td>
+<td><code>{zombie: 3,  brute: 1}</code></td>
+<td>neige, terre, laine, feuilles…</td>
+</tr>
+<tr>
+<td><code>casse.bois</code></td>
+<td><code>{zombie: 8,  brute: 3}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>casse.pierre</code></td>
+<td><code>{zombie: 16, brute: 6}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>casse.fer</code></td>
+<td><code>{zombie: -1, brute: 15}</code></td>
+<td>-1 : incassable</td>
+</tr>
+<tr>
+<td><code>casse_groupe</code></td>
+<td><code>[1.0, 1.7, 2.2]</code></td>
+<td>efficacité de 1, 2, 3+ zombies sur le même bloc</td>
+</tr>
+<tr>
+<td><code>sapeur_meche_s</code></td>
+<td><code>3</code></td>
+<td>Sapeur (zombie à la dynamite, vagues dès la nuit 7) : collé à un mur, il allume sa mèche puis saute.</td>
+</tr>
+<tr>
+<td><code>sapeur_rayon</code></td>
+<td><code>2.5</code></td>
+<td>blocs construits emportés autour du point d'impact</td>
+</tr>
+<tr>
+<td><code>sapeur_degats</code></td>
+<td><code>8</code></td>
+<td>dégâts aux joueurs tout près</td>
+</tr>
+<tr>
+<td><code>sapeur_casse_fer</code></td>
+<td><code>false</code></td>
+<td>le mur de ferraille et le fer résistent à l'explosion</td>
+</tr>
+<tr>
+<td><code>colosse_pv_base</code></td>
+<td><code>300</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>colosse_pv_par_joueur</code></td>
+<td><code>75</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>colosse_heure</code></td>
+<td><code>18000</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>colosse_vitesse</code></td>
+<td><code>0.13</code></td>
+<td>blocs par tick (2,6 blocs/s), en ligne droite vers le générateur</td>
+</tr>
+<tr>
+<td><code>colosse_casse_facteur</code></td>
+<td><code>3</code></td>
+<td>casse les murs construits 3 fois plus vite qu'une Brute (pierre : 2 s)</td>
+</tr>
+<tr>
+<td><code>colosse_coup_ticks</code></td>
+<td><code>30</code></td>
+<td>un coup sur un joueur proche toutes les 1,5 s</td>
+</tr>
+<tr>
+<td><code>colosse_degats</code></td>
+<td><code>12</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="carte">carte<a class="headerlink" href="#carte" title="Permanent link">&para;</a></h2>
+<p>carte d'expédition commune (Carte.java)</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rayon_vue</code></td>
+<td><code>24</code></td>
+<td>blocs autour d'un joueur qui portent une carte d'expédition, notés chaque seconde</td>
+</tr>
+<tr>
+<td><code>rayon_base</code></td>
+<td><code>48</code></td>
+<td>blocs autour du générateur connus d'office sur le panneau</td>
+</tr>
+</tbody>
+</table>
+<h2 id="armes">armes<a class="headerlink" href="#armes" title="Permanent link">&para;</a></h2>
+<p>armes de mêlée (Armes.java). Repères vanilla : épée de fer 6 dégâts à 1,6 coup/s, hache de fer 9 à 0,9</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>chance_lacher_zombie</code></td>
+<td><code>0.25</code></td>
+<td>un zombie armé lâche son arme (abîmée) à sa mort</td>
+</tr>
+<tr>
+<td><code>degats_outil</code></td>
+<td><code>1.0</code></td>
+<td>haches, pioches, pelles, houes vanilla : frappent comme un poing (1 point), sans balayage</td>
+</tr>
+<tr>
+<td><code>couteau</code></td>
+<td><code>{degats: 4, vitesse: 1.8, portee: 1.5, geste: estoc,  geste_ticks: 4,  usure: 180}</code></td>
+<td>degats, vitesse (coups/s), portee (blocs, 3 en vanilla), geste : frappe ou estoc, geste_ticks : durée du geste, usure : coups avant de casser, recul : recul en plus (attribut attack_knockback)</td>
+</tr>
+<tr>
+<td><code>batte</code></td>
+<td><code>{degats: 5, vitesse: 1.4, portee: 3, geste: frappe, geste_ticks: 8,  usure: 150, recul: 1.0}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>pied_de_biche</code></td>
+<td><code>{degats: 6, vitesse: 1.2, portee: 3, geste: frappe, geste_ticks: 7,  usure: 300, vitesse_bois: 6}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>barre_fer</code></td>
+<td><code>{degats: 8, vitesse: 1, portee: 3.5, geste: frappe, geste_ticks: 10, usure: 250, bonus_brute: 0.3}</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="armes_feu">armes_feu<a class="headerlink" href="#armes_feu" title="Permanent link">&para;</a></h2>
+<p>armes à feu (ArmesAFeu.java) : tir calculé par le serveur, munitions rares</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tete</code></td>
+<td><code>1.4</code></td>
+<td>tir à la tête : dégâts × 2 (un Rôdeur tombe d'une balle dans la tête, même au jour 15)</td>
+</tr>
+<tr>
+<td><code>colosse</code></td>
+<td><code>0.5</code></td>
+<td>le Colosse encaisse moitié moins (la dernière nuit reste une défense)</td>
+</tr>
+<tr>
+<td><code>bruit</code></td>
+<td><code>32</code></td>
+<td>les zombies à moins de 32 blocs d'un tir viennent</td>
+</tr>
+<tr>
+<td><code>coup_de_crosse</code></td>
+<td><code>2</code></td>
+<td>dégâts en mêlée avec l'arme</td>
+</tr>
+<tr>
+<td><code>revolver</code></td>
+<td><code>{chargeur: 6, degats: 15, plombs: 1, dispersion: 0.4, portee: 40, portee_pleine: 25, cadence_ticks: 8,  recharge_s: 3}</code></td>
+<td>chargeur, degats (par plomb), plombs, dispersion (degrés), portee, portee_pleine (au-delà, les dégâts baissent jusqu'à 40 %), cadence_ticks (délai entre deux coups), recharge_s Rôdeur : 20 PV au jour 1, 29,8 au jour 15 (pv_par_jour 0,035) : 15 par balle = deux balles au corps jusqu'au bout. Fusil à bout portant : 6 plombs × 5,5 = 33, un Rôdeur d'un coup ; au-delà de portee_pleine, les plombs s'écartent.</td>
+</tr>
+<tr>
+<td><code>fusil</code></td>
+<td><code>{chargeur: 2, degats: 5.5, plombs: 6, dispersion: 6, portee: 16, portee_pleine: 6, cadence_ticks: 16, recharge_s: 2.5}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>carabine</code></td>
+<td><code>{chargeur: 7, degats: 12, plombs: 1, dispersion: 0.6, portee: 50, portee_pleine: 32, cadence_ticks: 12, recharge_s: 0.7, une_a_une: true}</code></td>
+<td>Carabine à levier : balles de revolver, rechargée une balle à la fois (recharge_s par balle), on peut tirer pendant.</td>
+</tr>
+<tr>
+<td><code>fusil_lunette</code></td>
+<td><code>{chargeur: 5, degats: 35, plombs: 1, dispersion: 4, dispersion_lunette: 0.05, portee: 90, portee_pleine: 70, cadence_ticks: 30, recharge_s: 4, zoom: 0.27}</code></td>
+<td>Fusil à lunette : 35 au corps (un Rôdeur jusqu'au jour 7), x2 à la tête. Imprécis à la hanche (dispersion), précis accroupi à la lunette (dispersion_lunette, zoom). Verrou à manœuvrer : cadence lente. zoom : part du champ de vision gardée (0,1 à 0,49)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="camps">camps<a class="headerlink" href="#camps" title="Permanent link">&para;</a></h2>
+<p>camps de pillards (Camps.java, structure froid:village/camp d'outils/villages.py)</p>
+<table>
+<thead>
+<tr>
+<th>Clé</th>
+<th>Valeur</th>
+<th>Explication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>jour_min</code></td>
+<td><code>1</code></td>
+<td>gardes à partir de ce jour (1 : dès le début de la partie)</td>
+</tr>
+<tr>
+<td><code>distance_min</code></td>
+<td><code>50</code></td>
+<td>pas de gardes à moins de 50 blocs du générateur (un camp collé à la base dort)</td>
+</tr>
+<tr>
+<td><code>rayon_reveil</code></td>
+<td><code>48</code></td>
+<td>un joueur plus près que ça réveille le camp</td>
+</tr>
+<tr>
+<td><code>rayon_oubli</code></td>
+<td><code>96</code></td>
+<td>plus personne à cette distance : les gardes disparaissent</td>
+</tr>
+<tr>
+<td><code>gardes</code></td>
+<td><code>10</code></td>
+<td>gardes par camp, chef en plus, quel que soit le nombre de joueurs ; pas de renfort,</td>
+</tr>
+<tr>
+<td><code>part_tireurs</code></td>
+<td><code>0.35</code></td>
+<td>un garde tué ne revient pas (1.4.8) tireurs (pillards au fusil de chasse) ; les autres sont des cogneurs armés</td>
+</tr>
+<tr>
+<td><code>pv_par_jour</code></td>
+<td><code>0.026</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>tireur</code></td>
+<td><code>{vitesse: 0.35, pv: 30, degats: 2.4, degats_par_jour: 0.2, precision: 0.65, cadence_ticks: 83, portee: 24, distance: 12}</code></td>
+<td>vitesse : déplacement (0,35 = pillard et vindicateur vanilla, 0,23 = Rôdeur, 0,1 = joueur qui marche) tire au fusil, imprécis ; s'approche à 12 blocs, tire jusqu'à 24 (1.4.1 : tir 40 % moins fréquent et 40 % moins fort)</td>
+</tr>
+<tr>
+<td><code>cogneur</code></td>
+<td><code>{vitesse: 0.35, pv: 36, degats: 4, degats_par_jour: 0.1}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chance_arme</code></td>
+<td><code>0.4</code></td>
+<td>un cogneur lâche son arme (une vraie)</td>
+</tr>
+<tr>
+<td><code>butin</code></td>
+<td><code>{FERRAILLE: 0.5, CONSERVE: 0.25, BANDAGE: 0.2, VIS: 0.2}</code></td>
+<td>butin : chance, ou "chance quantité" (ex. "0.3 1-2")</td>
+</tr>
+<tr>
+<td><code>butin_tireur</code></td>
+<td><code>{BALLE: "0.3 1-2", CARTOUCHE: 0.15}</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>rayon_camp</code></td>
+<td><code>80</code></td>
+<td>un poste appartient au drapeau le plus proche, à moins de 80 blocs</td>
+</tr>
+<tr>
+<td><code>chef</code></td>
+<td></td>
+<td>chef du camp, près du drapeau ; chef et tous les gardes tués = camp libéré</td>
+</tr>
+<tr>
+<td><code>chef.vitesse</code></td>
+<td><code>0.35</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chef.pv</code></td>
+<td><code>80</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chef.pv_par_joueur</code></td>
+<td><code>20</code></td>
+<td>par joueur proche au réveil, au-delà du premier</td>
+</tr>
+<tr>
+<td><code>chef.degats</code></td>
+<td><code>7</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chef.echelle</code></td>
+<td><code>1.3</code></td>
+<td>taille (1 = vindicateur normal)</td>
+</tr>
+<tr>
+<td><code>chef.butin</code></td>
+<td><code>{BARRE_FER: 1.0, CONSERVE: 1.0, BANDAGE: 0.6, FERRAILLE: 1.0, REVOLVER: 0.4, FUSIL: 0.25, CARABINE: 0.2, FUSIL_LUNETTE: 0.12,</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>chef.BALLE</code></td>
+<td><code>"1.0 3-5", CARTOUCHE: "0.6 2-3", BALLE_LONGUE: "0.4 2-3"}</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Retour en haut de la page
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pied de page" >
+        
+          
+          <a href="../versions/" class="md-footer__link md-footer__link--prev" aria-label="Précédent: Journal des versions">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Précédent
+              </span>
+              <div class="md-ellipsis">
+                Journal des versions
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../recherches-yml/" class="md-footer__link md-footer__link--next" aria-label="Suivant: Tous les réglages : recherches.yml">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Suivant
+              </span>
+              <div class="md-ellipsis">
+                Tous les réglages : recherches.yml
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Les chiffres de ce wiki sont lus dans les réglages du plugin à chaque build.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "navigation.instant", "search.suggest", "search.highlight", "content.tooltips", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
